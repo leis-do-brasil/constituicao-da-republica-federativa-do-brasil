@@ -166,7 +166,6 @@
 - [Art. 114.](art-114.md)
 - [Art. 115.](art-115.md)
 - [Art. 116.](art-116.md)
-- [Art. 117.](art-117.md)
 - [Seção VI · Dos Tribunais e Juízes Eleitorais](Título-04/Capítulo-03/secao-006.md)
 - [Art. 118.](art-118.md)
 - [Art. 119.](art-119.md)
