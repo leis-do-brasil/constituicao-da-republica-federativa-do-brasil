@@ -328,7 +328,6 @@
 - [Art. 231.](art-231.md)
 - [Art. 232.](art-232.md)
 - [TÍTULO IX · Das Disposições Constitucionais Gerais](outros/Título-9.md)
-- [Art. 233.](art-233.md)
 - [Art. 234.](art-234.md)
 - [Art. 235.](art-235.md)
 - [Art. 236.](art-236.md)
