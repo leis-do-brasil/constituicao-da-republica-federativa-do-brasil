@@ -343,5 +343,8 @@
 - [Art. 245.](art-245.md)
 - [Art. 246.](art-246.md)
 - [Art. 247.](art-247.md)
+- [Art. 248.](art-248.md)
+- [Art. 249.](art-249.md)
+- [Art. 250.](art-250.md)
 - [Brasília, 5 de outubro de 1988.](outros/fecho.md)
 - [assinaturas](outros/assinaturas.md)
