@@ -216,6 +216,7 @@
 - [Art. 147.](art-147.md)
 - [Art. 148.](art-148.md)
 - [Art. 149.](art-149.md)
+- [Art. 149-A.](art-149-A.md)
 - [Seção II · Das Limitações do Poder de Tributar](Título-06/Capítulo-01/secao-002.md)
 - [Art. 150.](art-150.md)
 - [Art. 151.](art-151.md)
