@@ -213,6 +213,7 @@
 - [Seção I · Dos Princípios Gerais](Título-06/Capítulo-01/secao-001.md)
 - [Art. 145.](art-145.md)
 - [Art. 146.](art-146.md)
+- [Art. 146-A.](art-146-A.md)
 - [Art. 147.](art-147.md)
 - [Art. 148.](art-148.md)
 - [Art. 149.](art-149.md)
