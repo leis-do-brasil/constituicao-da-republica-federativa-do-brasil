@@ -42,6 +42,7 @@
 - [Art. 28.](art-028.md)
 - [CAPÍTULO IV · Dos Municípios](outros/Título-3-Capítulo-4.md)
 - [Art. 29.](art-029.md)
+- [Art. 29-A.](art-029-A.md)
 - [Art. 30.](art-030.md)
 - [Art. 31.](art-031.md)
 - [CAPÍTULO V · Do Distrito Federal e dos Territórios](outros/Título-3-Capítulo-5.md)
