@@ -1,8 +1,8 @@
 ## Art. 103-B.
 
-O Conselho Nacional de Justiça compõe-se de quinze membros com mais de trinta e cinco e menos de sessenta e seis anos de idade, com mandato de dois anos, admitida uma recondução, sendo:
+O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo:
 
-I – um Ministro do Supremo Tribunal Federal, indicado pelo respectivo tribunal;
+I – o Presidente do Supremo Tribunal Federal;
 
 II – um Ministro do Superior Tribunal de Justiça, indicado pelo respectivo tribunal;
 
@@ -28,9 +28,9 @@ XII – dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados d
 
 XIII – dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.
 
-§ 1º O Conselho será presidido pelo Ministro do Supremo Tribunal Federal, que votará em caso de empate, ficando excluído da distribuição de processos naquele tribunal.
+§ 1º O Conselho será presidido pelo Presidente do Supremo Tribunal Federal e, nas suas ausências e impedimentos, pelo Vice-Presidente do Supremo Tribunal Federal.
 
-§ 2º Os membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.
+§ 2º Os demais membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.
 
 § 3º Não efetuadas, no prazo legal, as indicações previstas neste artigo, caberá a escolha ao Supremo Tribunal Federal.
 
