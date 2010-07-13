@@ -324,7 +324,7 @@
 - [Art. 224.](art-224.md)
 - [CAPÍTULO VI · Do Meio Ambiente](outros/Título-8-Capítulo-6.md)
 - [Art. 225.](art-225.md)
-- [CAPÍTULO VII · Da Família, da Criança, do Adolescente e do Idoso](outros/Título-8-Capítulo-7.md)
+- [CAPÍTULO VII · Da Família, da Criança, do Adolescente, do Jovem e do Idoso](outros/Título-8-Capítulo-7.md)
 - [Art. 226.](art-226.md)
 - [Art. 227.](art-227.md)
 - [Art. 228.](art-228.md)
