@@ -311,6 +311,7 @@
 - [Seção II · Da Cultura](Título-08/Capítulo-03/secao-002.md)
 - [Art. 215.](art-215.md)
 - [Art. 216.](art-216.md)
+- [Art. 216-A.](art-216-A.md)
 - [Seção III · Do Desporto](Título-08/Capítulo-03/secao-003.md)
 - [Art. 217.](art-217.md)
 - [CAPÍTULO IV · Da Ciência e Tecnologia](outros/Título-8-Capítulo-4.md)
