@@ -1,1 +1,1 @@
-## CAPÍTULO IV · Da Ciência e Tecnologia
+## CAPÍTULO IV · DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO
