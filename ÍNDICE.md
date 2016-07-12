@@ -162,7 +162,7 @@
 - [Art. 108.](art-108.md)
 - [Art. 109.](art-109.md)
 - [Art. 110.](art-110.md)
-- [Seção V · Dos Tribunais e Juízes do Trabalho](Título-04/Capítulo-03/secao-005.md)
+- [Seção V · Do Tribunal Superior do Trabalho, dos Tribunais Regionais do Trabalho e dos Juízes do Trabalho](Título-04/Capítulo-03/secao-005.md)
 - [Art. 111.](art-111.md)
 - [Art. 111-A.](art-111-A.md)
 - [Art. 112.](art-112.md)

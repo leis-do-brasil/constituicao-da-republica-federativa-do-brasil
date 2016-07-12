@@ -1,1 +1,1 @@
-## Seção V · Dos Tribunais e Juízes do Trabalho
+## Seção V · Do Tribunal Superior do Trabalho, dos Tribunais Regionais do Trabalho e dos Juízes do Trabalho
