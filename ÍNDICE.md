@@ -248,6 +248,7 @@
 - [Seção II · Dos Orçamentos](Título-06/Capítulo-02/secao-002.md)
 - [Art. 165.](art-165.md)
 - [Art. 166.](art-166.md)
+- [Art. 166-A.](art-166-A.md)
 - [Art. 167.](art-167.md)
 - [Art. 168.](art-168.md)
 - [Art. 169.](art-169.md)
